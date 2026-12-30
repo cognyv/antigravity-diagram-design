@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "diagram-design": {
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/skills/diagram-design/scripts/mcp_server.py"
+      ]
+    }
+  }
+}

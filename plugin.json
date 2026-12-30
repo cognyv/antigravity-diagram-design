@@ -1,0 +1,18 @@
+{
+  "name": "diagram-design",
+  "displayName": "Diagram Design",
+  "version": "2.6.294",
+  "description": "Editorial diagram design in your brand as self-contained HTML + SVG across 54 diagram types, with draw.io, Mermaid, Excalidraw, and PlantUML import plus SVG, PNG, and PDF export (ported for Antigravity from cathrynlavery/diagram-design).",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Cognyv",
+    "url": "https://github.com/cognyv"
+  },
+  "homepage": "https://github.com/cognyv/antigravity-diagram-design",
+  "repository": "https://github.com/cognyv/antigravity-diagram-design",
+  "suggestedPrompts": [
+    "Make an architecture diagram of my app with frontend, API, database, and cache",
+    "Onboard diagram-design to my brand and save it as a reusable profile",
+    "Import a Mermaid or draw.io diagram and redraw it as clean editorial HTML + SVG"
+  ]
+}
